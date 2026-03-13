@@ -1,12 +1,13 @@
 {
-  "name": "nano-banana",
-  "version": "0.1.0",
+  "name": "maza",
+  "version": "1.0.0",
+  "description": "Modern web application built with Next.js, React, and TailwindCSS",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx"
   },
   "dependencies": {
     "clsx": "^2.1.1",
